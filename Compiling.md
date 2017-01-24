@@ -1,5 +1,18 @@
 # Compilation Setup
 
+## Pre-requisites
+
+In order to successfully compile and use this project, you will need an environment having the following items.
+
+### Build Environment
+The build server requires Golang and Docker and will require a Hub scan engine from a Black Duck Hub instance.
+
+### OpenShift Environment
+This is designed to work with OpenShift 3.2 and higher. Older versions of OpenShift 3 may work, but have not been tested. 
+
+### Black Duck Hub Environment
+This integration is designed to work with Black Duck Hub 3.4.0 and later. While older versions of Hub may work, we're unlikely to test against them.
+
 ## Setting up the workspace and building
 
 This integration is written primarily in Golang (Go). Go programs are generally compiled within workspaces: https://golang.org/doc/code.html.
