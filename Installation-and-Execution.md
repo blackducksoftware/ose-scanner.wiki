@@ -24,7 +24,7 @@ Note: There is a known permissions issue with the ```hub_ose_controller```. Unti
 ## Controller Syntax
 The controller is run on the OpenShift master node, and requires you to login to OpenShift first.
 
-``` ./controller --scanner [id] --h [host] --p 443 --s https --u [user] --w [[password]] --workers 2
+``` ./controller --scanner [id] --h [host] --p 443 --s https --u [user] --w [password] --workers 2
 
 # Tested environments
 Testing has been performed using Hub versions 3.4.0 and 3.4.3 and the Red Hat OpenShift Container Development Kit for OpenShift 3.3. Earlier versions were tested against the CDK for OpenShift 3.2, but OpenShift 3.2 is no longer a supported platform.
