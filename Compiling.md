@@ -23,7 +23,7 @@ Please see the [OpsSight Connector Installation Guide](https://blackducksoftware
 
 # Setting up the workspace and building
 
-Pick a workspace dir for this project. For example ~/work Set the GOPATH, then make other directories within it.
+Pick a workspace dir for this project. For example ~/work.  Next, set the GOPATH, then make other directories within it.
 
 ```
 export GOPATH=~/work
