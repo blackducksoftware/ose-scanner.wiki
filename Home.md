@@ -18,8 +18,8 @@ The latest version of the OpsSight Connector supports both [Kubernetes](https://
 For more information on the OpsSight Connector, see the:
 
 * the [ose-scanner README](https://github.com/blackducksoftware/ose-scanner)
-* OpsSight Connector Installation Guide (Includes Release Notes and Supported Platforms)
-* OpsSight Connector Security Disclosures
+* OpsSight Connector [Installation Guide](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107741300/OpsSight+Installation+Guide) (Includes Release Notes and Supported Platforms)
+* OpsSight Connector [Security Disclosures](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107741331/OpsSight+Security+Disclosures)
 
 # Components
 
@@ -49,7 +49,7 @@ For information on building the OpsSight Connector from scratch, please see the 
 
 # Installation
 
-For information on installing the OpsSight Connector (either one you have built from scratch, or from a tar file received from an authorized Black Duck customer success representative), go [here](https://blackducksoftware.atlassian.net/wiki/spaces/INTDOCS/pages/65503233/Black+Duck+OpsSight+for+OpenShift+Installation+Guide).
+For information on installing the OpsSight Connector (either one you have built from scratch, or from a tar file received from an authorized Black Duck customer success representative), go [here](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107741300/OpsSight+Installation+Guide).
 
 # Debugging
 
